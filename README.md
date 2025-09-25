@@ -1,6 +1,4 @@
-# TML25_A4_16
-
-# Explainability (TML Assignment 4 – Team 16)
+# Model Explainability
 
 This repository contains the implementation for Assignment 4 of the TML25 course. The main objective is to explore and compare multiple explainability techniques such as **Network Dissection**, **Grad-CAM**, and **LIME** on a pretrained ResNet-50 using ImageNet images. The assignment is divided into four tasks doing in a comparative evaluation of the different methods.
 
